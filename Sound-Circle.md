@@ -11,3 +11,5 @@
 
 # Interactions
 ### Distance based sound effects
+*Volume control*
+*Amplitude modulation*

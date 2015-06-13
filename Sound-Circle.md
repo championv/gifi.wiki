@@ -43,7 +43,10 @@ Every sound has to have a circle.
 
 
 # Interactions
+SC uses mouse and touch actions to provide more interactive experiences.
+//
 ### Distance based sound effects
+SC player
 * Volume control
 * Pitch control
 

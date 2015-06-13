@@ -1,15 +1,13 @@
-## How can GIFI represent a sound orbit?
+# How can GIFI represent a sound orbit?
 
 
-## Sound Circle generation
+# Sound Circle generation
 
-## Animating sound circle
+# Animating sound circle
 
-## Synchronization
+# Synchronization
 
-## Visualization
+# Visualization
 
-## Interactions
-
-#### Sound effects based on the distance between the circle center and the user mouse/touch point
-**ddd**
+# Interactions
+### Distance based sound effects

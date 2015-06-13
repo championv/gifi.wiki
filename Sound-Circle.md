@@ -18,25 +18,25 @@ The SC animation is represented in a radius and 2-D points with timing.
 The user can mark the location of the SC in the every 100 ms.
 But even if the SC has very sparse circles, GIFI decoder linearly interpolate it.
 Let's assume a SC has n centroids, <t_1, (x_1, y_1)>, <t_2, (x_2, y_2)>, ..., <t_n, (x_n, y_n)>.
-Then the decoder generate the linear moving model,
-x = (x_(i+1)-x_i) / (t_(i+1)-t_i) * t + x_i, for t in [t_i, t_(i+1)]
-y = (y_(i+1)-y_i) / (t_(i+1)-t_i) * t + y_i, for t in [t_i, t_(i+1)]
-
+Then the decoder generate the linear moving model,  
+x = (x_(i+1)-x_i) / (t_(i+1)-t_i) * t + x_i, for t in [t_i, t_(i+1)]  
+y = (y_(i+1)-y_i) / (t_(i+1)-t_i) * t + y_i, for t in [t_i, t_(i+1)]  
+  
 Let's have an example of animating SC with a SC whose parameters are as below.
 * sound playing time: 1300 ms
 * schedule: 400 ms ~ 1699 ms, 3100 ms ~ 4399 ms
 * radius: 100 px
-* centroids: <400, (233, 432)>, <1200, (544, 555)>, <3700, (440, 220)>
-
+* centroids: <400, (233, 432)>, <1200, (544, 555)>, <3700, (440, 220)>  
+  
 The example SC has three centroids.
 The first centroid at the initial sound starting time is mendatory for all SCs.
 If the number of centroids is more than two, the SC animates according to the specified time.
 In the example, the second centroid is at time 1200 ms.
-The decoder genrates the linear animating model for each axis as below.
-x = (544-233) / (1200-400) * t + 233, for t in [400, 1200]
-x = (440-544) / (3700-1200) * t + 544, for t in [1200, 3700]
-y = (555-432) / (1200-400) * t + 432, for t in [400, 1200]
-y = (220-555) / (3700-1200) * t + 555, for t in [1200, 3700]
+The decoder genrates the linear animating model for each axis as below.  
+x = (544-233) / (1200-400) * t + 233, for t in [400, 1200]  
+x = (440-544) / (3700-1200) * t + 544, for t in [1200, 3700]  
+y = (555-432) / (1200-400) * t + 432, for t in [400, 1200]  
+y = (220-555) / (3700-1200) * t + 555, for t in [1200, 3700]  
 
 Every sound has to have a circle.
 

@@ -19,6 +19,7 @@ The user can mark the location of the SC in the every 100 ms.
 But even if the SC has very sparse circles, GIFI decoder linearly interpolate it.
 Let's assume a SC has n centroids, <t_1, (x_1, y_1)>, <t_2, (x_2, y_2)>, ..., <t_n, (x_n, y_n)>.
 Then the decoder generate the linear moving model,  
+  
 x = (x_(i+1)-x_i) / (t_(i+1)-t_i) * t + x_i, for t in [t_i, t_(i+1)]  
 y = (y_(i+1)-y_i) / (t_(i+1)-t_i) * t + y_i, for t in [t_i, t_(i+1)]  
   

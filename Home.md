@@ -8,8 +8,7 @@ And I believed if I add some interactions with it, it would be wonderful.
 
 # My analysis on GIF
 GIF is the oldest image file format which is used until now.
-The official versions of GIF are 87a and 89a which are made up almost 25 years ago!
-Isn't it so surprising?
+The currently supported GIF versions are 87a and 89a which are made up almost 25 years ago!
 As you know 
 
 

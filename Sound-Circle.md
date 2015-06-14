@@ -43,10 +43,11 @@ Every sound has to have a circle.
 
 
 # Interactions
-SC uses mouse and touch actions to provide more interactive experiences.
+SC uses mouse pointer position and touch actions to provide more interactive experiences.
+## The alternative of hover state on touch devices
 //
 ### Distance based sound effects
-SC player
+SC player measure the distance between the mouse pointer position / the touch 
 * Volume control
 * Pitch control
 

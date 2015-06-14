@@ -44,7 +44,15 @@ Every sound has to have a circle.
 
 # Interactions
 SC uses mouse pointer position and touch actions to provide more interactive experiences.
-## The alternative of hover state on touch devices
+## The alternative of mouse pointer hovering position for touch interface.
+These days lots of web contents are consumed on the smart phone.
+Unfortunately, there is no hovering mouse pointer position alternative for the touch interface.
+So I decided to map mouse hovering position to the touch click position as temporary method.
+  
+One interest thing about this issue is the Samsung Galaxy Note's S-Pen.
+It captures the hovering pen position so that it can partially resolve the problem.
+
+
 //
 ### Distance based sound effects
 SC player measure the distance between the mouse pointer position / the touch 

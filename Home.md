@@ -6,7 +6,7 @@ That is the SOUND.
 That missing motivated me to blend the sound with gif.
 And I believed if I add some interactions with it, it would be wonderful.
 
-# My analysis about the existing GIF
+# My analysis on GIF
 GIF is the oldest image file format which is used until now.
 The official versions of GIF are 87a and 89a which are made up almost 25 years ago!
 Isn't it so surprising?

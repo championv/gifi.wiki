@@ -6,10 +6,20 @@ That is the SOUND.
 That missing motivated me to blend the sound with gif.
 And I believed if I add some interactions with it, it would be wonderful.
 
-# My analysis on GIF
-GIF is the oldest image file format which is used until now.
-The currently supported GIF versions are 87a and 89a which are made up almost 25 years ago!
-As you know 
+# My analysis on GIF and other image formats
+GIF is the oldest image file format used now.
+I believe the advantages are its animating feature and lightness and they compose the unique experience of GIF itself.
+It made GIF as a unique noun and many services such as GIPHY (GIF sharing), GIFs (expressing human emotion in GIF), and so on.
+These advantages make GIF survive until now.
+
+The currently used GIF versions are 87a and 89a which means the last update was done in 1989.
+The uniqueness of GIF is cool but the computer technologies grew up too much for 25 years.
+Also other image formats are born very long time ago, although there were some updates.  
+// image formats birth year and lated version year table here  
+// image formats / birth year / lated update date  
+At this point I recognized that all the image file formats does not consider the mobile computing environment when they were born.
+
+
 
 
 # Problem statement

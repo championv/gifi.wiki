@@ -8,7 +8,7 @@
 ### sound end
 
 
-# Animating sound circle
+# Animation
 Sound circle can move on the time line. For supporting it, it stores circle centroids associated with the timeline. 
 Before assigning the animating circle to the SC, the schedule has to be built up first.
 At the timing of the first sound starting, there has to be a first circle.

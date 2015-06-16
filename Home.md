@@ -1,7 +1,7 @@
-Whenever I see a gif, I feel something is missing.
-That is the SOUND.
-That missing motivated me to blend the sound with gif.
-And I believed if I add some interactions with it, it would be wonderful.
+Whenever I see a gif, I feel something is missing.  
+That is the SOUND.  
+That missing motivated me to blend the sound with gif.  
+And I believed if I add some interactions with it, it would be wonderful.  
 
 # My analysis on GIF and other image formats
 GIF is the oldest image file format used now.

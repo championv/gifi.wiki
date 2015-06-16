@@ -66,8 +66,10 @@ Based on the vector, it generates two kinds of sound effects as below.
 SC player calculates the distance,
 distance = |v_audiance|  
 , and makes use of it for linear volume and pitch control.
-* Volume control: volume = (max_volume-min_volume) * distance/sound_circle_radius + min_volume  
-* Pitch control: pitch = (max_pitch-min_pitch) * distance/sound_circle_radius + min_pitch  
+* Volume control  
+volume = (max_volume-min_volume) * distance/sound_circle_radius + min_volume  
+* Pitch control  
+pitch = (max_pitch-min_pitch) * distance/sound_circle_radius + min_pitch  
   
 ##### Direction based sound effects
 SC player calculates the disparity,

@@ -17,11 +17,11 @@ The time unit of the sound circle animation is 100 ms.
 The SC animation is represented in a radius and 2-D points with timing.
 The user can mark the location of the SC in the every 100 ms.
 But even if the SC has very sparse circles, GIFI decoder linearly interpolate it.
-Let's assume a SC has n centroids, <t_1, (x_1, y_1)>, <t_2, (x_2, y_2)>, ..., <t_n, (x_n, y_n)>.
+Let's assume a SC has n centroids, <t_1, (x_1, y_1)>, <t_2, (x_2, y_2)>, ..., <t_n, (x_n, y_n)>, which are sorted in time ascending order.
 Then the decoder generate the linear moving model,  
   
-x = (x_(i+1)-x_i) / (t_(i+1)-t_i) * t + x_i, for t in [t_i, t_(i+1)]  
-y = (y_(i+1)-y_i) / (t_(i+1)-t_i) * t + y_i, for t in [t_i, t_(i+1)]  
+x = (x_(i+1)-x_i) / (t_(i+1)-t_i) * (t-t_i) + x_i, for all t in [t_i, t_(i+1)]  
+y = (y_(i+1)-y_i) / (t_(i+1)-t_i) * (t-t_i) + y_i, for all t in [t_i, t_(i+1)]  
   
 Let's have an example of animating SC with a SC whose parameters are as below.
 * sound playing time: 1300 ms

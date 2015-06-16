@@ -1,6 +1,3 @@
-Welcome to the gifi wiki!
-
-# Motivation
 Whenever I saw a gif, I feel something is missing.
 That is the SOUND.
 That missing motivated me to blend the sound with gif.

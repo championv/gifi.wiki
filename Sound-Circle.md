@@ -55,10 +55,32 @@ It captures the hovering pen position so that it can partially resolve the probl
 
 
 //
-### Distance based sound effects
-SC player measure the distance between the mouse pointer position / the touch 
-* Volume control
-* Pitch control
+### Audiance Vector based sound effects
+SC palyer calculated the audiance vector,  
+v_audiance = v_sound_circle_center - v_mouse_position  
+or  
+v_audiance = v_sound_circle_center - v_touch_position    
+Based on the vector, it generates two kinds of sound effects as below.  
+
+##### Distance based sound effects
+SC player calculates the distance,
+distance = |v_audiance|  
+, and makes use of it for linear volume and pitch control.
+* Volume control: volume = (max_volume-min_volume) * distance/sound_circle_radius + min_volume  
+* Pitch control: pitch = (max_pitch-min_pitch) * distance/sound_circle_radius + min_pitch  
+  
+##### Direction based sound effects
+SC player calculates the disparity,
+disparity = v_audiance.x  
+, and makes use of it for linear volume and pitch disparity control.
+* Volume control  
+left_volume = volume - disparity  
+right_volume = volume + disparity 
+* Pitch control  
+left_pitch = pitch - disparity  
+right_pitch = pitch + disparity   
+
+
 
 # Sound Circle generation
 

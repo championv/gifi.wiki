@@ -54,7 +54,6 @@ One interest thing about this issue is the Samsung Galaxy Note's S-Pen.
 It captures the hovering pen position so that it can partially resolve the problem.
 
 
-//
 ### Audiance Vector based sound effects
 SC palyer calculated the audiance vector,  
 v_audiance = v_sound_circle_center - v_mouse_position  

@@ -13,9 +13,9 @@ sound circles schedules part here
 * version: "2015a", which informs decoder the sound circle scheduling method version.
 * size: the number of schedule-pieces.
 * schedule-piece
-** end-time: schedule-piece end-time
-** size: the number of sound indices which the schedule-piece contains.
-** indices: sound indices to be played during the schedule-piece
+ * end-time: schedule-piece end-time
+ * size: the number of sound indices which the schedule-piece contains.
+ * indices: sound indices to be played during the schedule-piece
   
 ### Sound circles
 GIFi expresses its sounds as sound-circles. Each [sound-circle](https://github.com/championv/gifi/wiki/Sound-circle) has radius, temporal circle positions, minimum volume, maximum volume, sound size, and original sound binary.
@@ -26,8 +26,8 @@ sound circles binary image here
 * min_vol: minimum sound volume for the interactive sound effect.
 * max_vol: maximum sound volume for the interactive sound effect.
 * Temporal circle position
-** time: time when sound-circle locates on the x and y described below.
-** x: x coordinate of the sound-circle on image.
-** y: y coordinate of the sound-circle on image.
+ * time: time when sound-circle locates on the x and y described below.
+ * x: x coordinate of the sound-circle on image.
+ * y: y coordinate of the sound-circle on image.
 * sound_size: original sound binary size in bytes.
 * sound: original sound binary.

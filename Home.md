@@ -6,11 +6,10 @@ And I believe if I season it with some interactions, it would be wonderful.
 GIFi is the more interactive GIF supporting sound effects.
 
 # My analysis on GIF and other image formats
-### Problems on existing image file formats
 GIF is the oldest image file format used now.
-I believe the advantages are its animating feature and lightness and they compose the unique experience of GIF itself.
-It made GIF as a unique noun and many services such as GIPHY (GIF sharing), GIFs (human emotion expressing in GIF), and so on.
-These advantages make GIF survive until now.
+I believe the advantages are its animating feature and lightness, which they compose the unique experience of GIF itself.
+It made GIF as a unique noun and services like [GIPHY](http://www.giphy.com)
+It is the secret key how GIF survive until now.
 
 The currently used GIF versions are 87a and 89a which means the last update was done in 1989.
 The uniqueness of GIF is cool but the computer technologies grew up too much for 25 years.
@@ -36,7 +35,7 @@ develope video formats and players.
 Second, images should open their mind.  
 That is images should do their endeavor to receive and understand viewer's intention and interactions.
 
-### Hints from GIF for next generation image formats
+# Hints from GIF for next generation image formats
 image should contain animation
 image vs video
 image vs audio (e.g., samsung sound shot)
@@ -57,7 +56,7 @@ why interactions?
 ### Constraints
   
 ### Approach
-GIFi presents sounds as circles called, [Sound Circle](https://github.com/championv/gifi/wiki/Sound-Circle).  
+GIFi expresses sounds as circles called, [Sound Circle](https://github.com/championv/gifi/wiki/Sound-Circle). Sound circles enable GIFi to be audible and interactive. They are generated and scheduled on the [GIFi creator](https://github.com/championv/gifi/wiki/gifi4j#creator).
 GIFi file format.  
 GIF binary  
 sound schedule  

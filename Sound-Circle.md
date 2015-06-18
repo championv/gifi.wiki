@@ -1,7 +1,4 @@
-# How can GIFI represent a sound orbit?
-
-# Data Structure
-
+# Basics  
 
 # Synchronization
 ### sound start

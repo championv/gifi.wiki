@@ -82,9 +82,5 @@ left_pitch = pitch - disparity
 right_pitch = pitch + disparity   
 
 
-
-# Sound Circle generation
-
-# Visualization
-
 # Binary Format
+For the binary format for sound circles and their schedule, please see [GIFi format](https://github.com/championv/wiki/GIFi format)

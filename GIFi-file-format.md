@@ -1,5 +1,5 @@
 image depicting GIFi file format here
-GIFi file consists of three parts, [GIF](https://github.com/championv/wiki/GIFi-file-format#GIF), [sound circle schedules](https://github.com/championv/wiki/GIFi-file-format#Sound-circle-schedules), and [sound circles]((https://github.com/championv/wiki/GIFi-file-format#sound-circles).
+GIFi file consists of three parts, [GIF](https://github.com/championv/wiki/GIFi-file-format#GIF), [sound circle schedules](https://github.com/championv/wiki/GIFi-file-format#Sound-circle-schedules), and [sound circles](https://github.com/championv/wiki/GIFi-file-format#sound-circles).
 ### GIF
 GIFi uses original GIF binary for the animation for reducing implementation complexities. The GIF part consists of two fields, gif_len and gif_bin.  
 GIF part image here
@@ -9,8 +9,8 @@ GIF part image here
 ### Sound circle schedules
 GIFi schedules its sounds into [schdule-picies](https://github.com/championv/wiki/Sound-circle#Scheduling) for synchronous sound playing. Each schedule-piece has its end-time and sound indices to play during the schedule-piece.  
 sound circles schedules part here
-* format: "Sound Schedule", which informs the method of sound circle scheduling. 
-* version: "2015a", which informs the method version.
+* format: "Sound Schedule", which informs decoder the sound circle scheduling part starts. 
+* version: "2015a", which informs decoder the sound circle scheduling method version.
 * size: the number of schedule-picies.
 * schedule-piece
 ** end-time: schedule-piece end-time
@@ -18,3 +18,16 @@ sound circles schedules part here
 ** indices: sound indices to be played during the schedule-piece
   
 ### Sound circles
+GIFi expresses its sounds as sound-circles. Each [sound-circle](https://github.com/championv/gifi/wiki/Sound-circle) has radius, temporal circle positions, minimum volume, maximum volume, sound size, and original sound binary.
+sound circles binary image here
+* format: "GIFi-SoundCircle", which informs decoder that a sound-circle part starts.
+* version: "2015a", which informs decoder the sound-circle binary format version.
+* radius: circle radius.
+* min_vol: minimum sound volume for the interactive sound effect.
+* max_vol: maximum sound volume for the interactive sound effect.
+* Temporal circle position
+** time: time when sound-circle locates on the x and y described below.
+** x: x coordinate of the sound-circle on image.
+** y: y coordinate of the sound-circle on image.
+* sound_size: original sound binary size in bytes.
+* sound: original sound binary.

@@ -1,5 +1,5 @@
-image depicting GIFi file format here
-GIFi file consists of three parts, [GIF](https://github.com/championv/wiki/GIFi-file-format#GIF), [sound circle schedules](https://github.com/championv/wiki/GIFi-file-format#Sound-circle-schedules), and [sound circles](https://github.com/championv/wiki/GIFi-file-format#sound-circles).
+image depicting GIFi file format here  
+The GIFi binary consists of three parts, [GIF](https://github.com/championv/wiki/GIFi-file-format#GIF), [sound circle schedules](https://github.com/championv/wiki/GIFi-file-format#Sound-circle-schedules), and [sound circles](https://github.com/championv/wiki/GIFi-file-format#sound-circles).
 ### GIF
 GIFi uses original GIF binary for the animation for reducing implementation complexities. The GIF part consists of two fields, gif_len and gif_bin.  
 GIF part image here

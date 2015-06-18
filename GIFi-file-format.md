@@ -7,11 +7,11 @@ GIF part image here
 * gif_bin: the original GIF binary.
   
 ### Sound circle schedules
-GIFi schedules its sounds into [schdule-picies](https://github.com/championv/wiki/Sound-circle#Scheduling) for synchronous sound playing. Each schedule-piece has its end-time and sound indices to play during the schedule-piece.  
+GIFi schedules its sounds into [schdule-pieces](https://github.com/championv/wiki/Sound-circle#Scheduling) for synchronous sound playing. Each schedule-piece has its end-time and sound indices to play during the schedule-piece.  
 sound circles schedules part here
 * format: "Sound Schedule", which informs decoder the sound circle scheduling part starts. 
 * version: "2015a", which informs decoder the sound circle scheduling method version.
-* size: the number of schedule-picies.
+* size: the number of schedule-pieces.
 * schedule-piece
 ** end-time: schedule-piece end-time
 ** size: the number of sound indices which the schedule-piece contains.

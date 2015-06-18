@@ -5,7 +5,7 @@ That missing motivated me to blend the sound with gif.
 And I believe if I season it with some interactions, it would be wonderful.  
 GIFi is the more interactive GIF supporting sound effects.
 
-# My analysis on GIF and other image formats
+# Analysis of GIF and other image formats
 GIF is the oldest image file format used now.
 I believe the advantages are its animating feature and lightness, which they compose the unique experience of GIF itself.
 It made GIF as a unique noun and services like [GIPHY](http://www.giphy.com)
@@ -35,7 +35,7 @@ develope video formats and players.
 Second, images should open their mind.  
 That is images should do their endeavor to receive and understand viewer's intention and interactions.
 
-# Hints from GIF for next generation image formats
+# The next generation image format
 image should contain animation
 image vs video
 image vs audio (e.g., samsung sound shot)

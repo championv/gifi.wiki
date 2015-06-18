@@ -83,4 +83,4 @@ right_pitch = pitch + disparity
 
 
 # Binary Format
-For the binary format for sound circles and their schedule, please see [GIFi format](https://github.com/championv/wiki/GIFi format)
+For the binary format for sound circles and their schedule, please see [GIFi format](https://github.com/championv/wiki/GIFi format).

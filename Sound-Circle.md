@@ -12,16 +12,15 @@ In this GIFi, the man's voice and woman's voice are represented as individual so
 If the woman's voice plays whenever the mouse is on the woman's face, users can hear "me, too." ahead of "I love you".
 To control these weird situations, GIFi supports pre-defined synchronous sound scheduling.
 But sometimes asynchronous sounds are also needed.
-One of simple examples is reaction sound, which should react to user's action immediately.
-GIFi currently only support synchronous sounds, and asynchronous sounds will be supported later.
+A simple examples is reaction sound, which should react to user's action immediately.
+So GIFi will support both types of sounds, but currently it only supports synchronous sounds.
   
 ### Synchronous sounds
 The GIFi creator can specify when a sound plays with gifi4j GIFi creator.
 The schedule is encoded into a series of schedule pieces.
   
 ##### Schedule piece
-##### sound start
-##### sound end
+
   
 ### Asynchronous
   

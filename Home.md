@@ -58,6 +58,7 @@ why interactions?
   
 ### Approach
 GIFi presents sounds as circles called, [Sound Circle](https://github.com/championv/gifi/wiki/Sound-Circle).  
+  
 To support the new file format, I implemented four tools, creator, encoder, decoder, and player.
 [gifi4j](https://github.com/championv/gifi/wiki/gifi4j) implements all four tooles in Java.
 [gifi4js] (https://github.com/championv/gifi/wiki/gifi4js) implements decoder and player in Javascript.

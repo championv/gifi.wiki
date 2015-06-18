@@ -6,6 +6,7 @@ And I believed if I season it with some interactions, it would be wonderful.
 GIFi is the more interactive GIF supporting sound effects.
 
 # My analysis on GIF and other image formats
+### Problems on existing image file formats
 GIF is the oldest image file format used now.
 I believe the advantages are its animating feature and lightness and they compose the unique experience of GIF itself.
 It made GIF as a unique noun and many services such as GIPHY (GIF sharing), GIFs (human emotion expressing in GIF), and so on.
@@ -35,32 +36,18 @@ develope video formats and players.
 Second, images should open their mind.  
 That is images should do their endeavor to receive and understand viewer's intention and interactions.
 
+### Hints from the longevity of GIF for new generation image formats
 
 
-
-
-
-# Problem statement
+# The Goal of GIFi
+### Problem statement
 Expand the GIF file format to include sounds with interaction
-
-# Constraints
-
-
-# My approach
-gifi4j
-* creator
-* encoder
-* decoder
-* player
-
-gifi4js
-* decoder
-* player
-
-
-# gifi4js Browser Compatibility Test
-
-
+  
+### Constraints
+  
+### Approach
+[gifi4j](https://github.com/championv/gifi/wiki/gifi4j) and  [gifi4js] (https://github.com/championv/gifi/wiki/gifi4js)
+  
 # Contributions
 Its javascript version decoder can run on almost any web browsers.
 So I can say gifi would be the world first file format which supports the user interaction without any "serious" and "heavy" machines like flash player, java VM, and so on.

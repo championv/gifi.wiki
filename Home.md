@@ -57,6 +57,7 @@ why interactions?
 ### Constraints
   
 ### Approach
+[Sound Circle](https://github.com/championv/gifi/wiki/Sound_Circle)
 [gifi4j](https://github.com/championv/gifi/wiki/gifi4j) and  [gifi4js] (https://github.com/championv/gifi/wiki/gifi4js)
   
 

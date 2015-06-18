@@ -1,3 +1,9 @@
-# What it is?
+It contains four Java-based tools for GIFi creation, encoding, decoding, and playing.
 
-# Usage
+# Creator
+
+# Encoder
+
+# Decoder
+
+# Player

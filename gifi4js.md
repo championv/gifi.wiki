@@ -1,1 +1,1 @@
-It will include Javascript-based decoder and player, which decodes and play GIFi, seamlessly.
+It will include Javascript-based decoder and player, which decodes and play GIFi, seamlessly. It will use Web Audio API for sound processing.

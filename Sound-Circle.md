@@ -5,7 +5,7 @@ And sometimes mouse pointer can locates on the overlapping area of two or many s
 In that case, the player mixes and plays all the sounds at the same time.
   
 # Scheduling
-Playing sound whenever the user mouse pointer in the orbit makes a side effect.
+Playing sound whenever the user mouse pointer in the orbit can make a side effect.
 There are many types of sounds but most of them should be aware of the situation around the sound itself.
 For example, there is a GIFi which shows a couple, a man saying "I love you.", and a woman saying "me, too.".
 In this GIFi, the man's voice and woman's voice are represented individual sound circles.

@@ -36,7 +36,7 @@ develope video formats and players.
 Second, images should open their mind.  
 That is images should do their endeavor to receive and understand viewer's intention and interactions.
 
-### Hints from the longevity of GIF for new generation image formats
+### Hints from GIF for next generation image formats
 
 
 # The Goal of GIFi

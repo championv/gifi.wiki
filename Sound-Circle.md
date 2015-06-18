@@ -50,7 +50,7 @@ So I decided to map mouse hovering position to the touch click position as tempo
 One interest thing about this issue is the Samsung Galaxy Note's S-Pen.
 It captures the hovering pen position so that it can partially resolve the problem.
   
-#### Audiance Vector based sound effects
+### Audiance Vector based sound effects
 image depicting the audiance vector here.
 SC palyer calculates the audiance vector,  
 v_audiance = v_mouse_position - v_sound_circle_center  

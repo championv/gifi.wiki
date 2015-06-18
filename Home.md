@@ -37,20 +37,37 @@ Second, images should open their mind.
 That is images should do their endeavor to receive and understand viewer's intention and interactions.
 
 ### Hints from GIF for next generation image formats
-
-
+image should contain animation
+image vs video
+image vs audio (e.g., samsung sound shot)
+video vs audio
+  
+# Related works
+RIA(Rich Internet Application) plug-in(Adobe flash, flex, shockwave, javascript based flash by Firefox, MS silverlight, JavaFX, Apple quicktime): heavy, javascript is including more features of them day by day, e.g., web based video player was on flash but these day they are based on HTML5.
+gif with sound
+video with interaction(Youtube)
+  
 # The Goal of GIFi
 ### Problem statement
 Expand the GIF file format to include sounds with interaction
+why gif?
+why sound?
+why interactions?
   
 ### Constraints
   
 ### Approach
 [gifi4j](https://github.com/championv/gifi/wiki/gifi4j) and  [gifi4js] (https://github.com/championv/gifi/wiki/gifi4js)
   
+
 # Contributions
+GIFi is the first image which seamlessly includes audio. (vs. samsung sound shot)
+world first file format supporting interactivity
 Its javascript version decoder can run on almost any web browsers.
 So I can say gifi would be the world first file format which supports the user interaction without any "serious" and "heavy" machines like flash player, java VM, and so on.
 
-
+# Future work
+high resolution image
+more sound circles
+visual reaction?
 

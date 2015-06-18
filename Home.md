@@ -2,7 +2,7 @@
 Whenever I see a gif, I feel something is missing.  
 That is the SOUND.  
 That missing motivated me to blend the sound with gif.  
-And I believed if I season it with some interactions, it would be wonderful.  
+And I believe if I season it with some interactions, it would be wonderful.  
 GIFi is the more interactive GIF supporting sound effects.
 
 # My analysis on GIF and other image formats

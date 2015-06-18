@@ -1,3 +1,1 @@
-# What it is?
-
-# Usage
+It will include Javascript-based decoder and player, which decodes and play GIFi, seamlessly.

@@ -58,6 +58,11 @@ why interactions?
   
 ### Approach
 GIFi presents sounds as circles called, [Sound Circle](https://github.com/championv/gifi/wiki/Sound-Circle).  
+GIFi file format.  
+GIF binary  
+sound schedule  
+sound circles  
+sound binaries  
   
 To support the new file format, I implemented four tools, creator, encoder, decoder, and player.
 [gifi4j](https://github.com/championv/gifi/wiki/gifi4j) implements all four tooles in Java.

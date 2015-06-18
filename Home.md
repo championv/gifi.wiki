@@ -5,7 +5,7 @@ That missing motivated me to blend the sound with gif.
 And I believe if I season it with some interactions, it would be wonderful.  
 GIFi is the more interactive GIF supporting sound effects.
 
-# Analysis of GIF and other image formats
+# Analysis of GIF and others
 GIF is the oldest image file format used now.
 I believe the advantages are its animating feature and lightness, which they compose the unique experience of GIF itself.
 It made GIF as a unique noun and services like [GIPHY](http://www.giphy.com)

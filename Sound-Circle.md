@@ -28,7 +28,11 @@ Each schedule piece consists of its end-time and name-tag of playable sounds.
 For example, in the piece #3, its end-time is t3 and playable sound is sound B.
   
 # Animation
-Sound circle can move on the time line. For supporting it, it stores circle centroids associated with the timeline. 
+Sound circle can animate as time goes. GIFi stores a series of a circle centroid with the associated time.
+Users of GIFi creator can locations the circle at specific time.
+Then the creator
+
+
 Before assigning the animating circle to the SC, the schedule has to be built up first.
 At the timing of the first sound starting, there has to be a first circle.
 The time unit of the sound circle animation is 100 ms.

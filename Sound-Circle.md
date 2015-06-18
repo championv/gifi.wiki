@@ -4,15 +4,25 @@ If user's interactions like mouse pointer (in desktop) or touch (in smart-phone)
 And sometimes mouse pointer can locates on the overlapping area of two or many sound circles.
 In that case, the player mixes and plays all the sounds at the same time.
 
-To lessen the burden on real-time sound mixing, GIFi supports pre-defined synchronous sound playing schedule.
-For mixing sounds in GIFi, the player needs to know the sound scheduling information.
-Currently GIFi only supports the synchronized Sounds in GIFi 
 
 In GIFi creation, users can season some interactive sound effects to the GIFi.
 GIFi supports 
 
 # Scheduling
-### Synchronous
+Playing sound whenever the user mouse pointer in the orbit makes a side effect.
+There are many types of sounds but most of them should be aware of the situation around the sound itself.
+For example, there is a GIFi which shows a couple, a man saying "I love you.", and a woman saying "me, too.".
+In this GIFi, the man's voice and woman's voice are represented individual sound circles.
+If the woman's voice plays whenever your mouse is on the woman's mouse, users can hear "me, too." ahead of the man's "I love you".
+To control these weird situations, GIFi supports pre-defined synchronous sound scheduling.
+But sometimes asynchronous sounds are also needed.
+One of simple examples is reaction sound, which should react to user's action immediately.
+GIFi currently only support synchronous sounds, and asynchronous sounds will be supported later.
+  
+### Synchronous sounds
+The GIFi creator can specify when a sound plays with gifi4j GIFi creator.
+The schedule is encoded into a series of schedule pieces.
+  
 ##### Schedule piece
 ##### sound start
 ##### sound end

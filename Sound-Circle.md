@@ -20,9 +20,9 @@ The GIFi creator can specify when a sound plays with gifi4j GIFi creator.
 The schedule is encoded into a series of schedule pieces.
   
 ##### Schedule piece
+The below image is an example of synchronous sounds.  
+synchronous sound image here
 
-  
-### Asynchronous
   
 # Animation
 Sound circle can move on the time line. For supporting it, it stores circle centroids associated with the timeline. 

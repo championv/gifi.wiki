@@ -1,4 +1,15 @@
-# Basics  
+GIFi renders its sound based on the interactions between users and sound circles.
+Sound circle is a circle which represents the orbit of the sound.
+If user's interactions like mouse pointer (in desktop) or touch (in smart-phone) are in the orbit of the sound, GIFi player plays the specific sound.
+And sometimes mouse pointer can locates on the overlapping area of two or many sound circles.
+In that case, the player mixes and plays all the sounds at the same time.
+
+To lessen the burden on real-time sound mixing, GIFi supports pre-defined synchronous sound playing schedule.
+For mixing sounds in GIFi, the player needs to know the sound scheduling information.
+Currently GIFi only supports the synchronized Sounds in GIFi 
+
+In GIFi creation, users can season some interactive sound effects to the GIFi.
+GIFi supports 
 
 # Scheduling
 ### Synchronous
@@ -83,4 +94,4 @@ right_pitch = pitch + disparity
 
 
 # Binary Format
-For the binary format for sound circles and their schedule, please see [GIFi format](https://github.com/championv/wiki/GIFi format).
+The binary format for sound circles and their schedule is written in [GIFi format](https://github.com/championv/wiki/GIFi format).

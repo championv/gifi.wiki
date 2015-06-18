@@ -21,8 +21,10 @@ The schedule is encoded into a series of schedule pieces.
   
 ##### Schedule piece
 The below image is an example of synchronous sounds.  
-synchronous sound image here
 ![](https://github.com/championv/gifi/blob/master/wiki_figures/schedule_piece.png)
+In the figure, sound A and sound B are scheduled.
+A sound piece is generated when one of them starts or stops so that the number of playable sounds during the piece does not change.
+Each schedule piece consists of its end-time and name-tag of playable sounds.
 
   
 # Animation

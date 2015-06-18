@@ -35,7 +35,7 @@ develope video formats and players.
 Second, images should open their mind.  
 That is images should do their endeavor to receive and understand viewer's intention and interactions.
 
-# The next generation image format
+# Next generation image format
 image should contain animation
 image vs video
 image vs audio (e.g., samsung sound shot)

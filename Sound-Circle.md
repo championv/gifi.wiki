@@ -1,10 +1,13 @@
 # Basics  
 
-# Synchronization
-### sound start
-### sound end
-
-
+# Scheduling
+### Synchronous
+##### Schedule piece
+##### sound start
+##### sound end
+  
+### Asynchronous
+  
 # Animation
 Sound circle can move on the time line. For supporting it, it stores circle centroids associated with the timeline. 
 Before assigning the animating circle to the SC, the schedule has to be built up first.

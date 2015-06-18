@@ -46,7 +46,7 @@ RIA(Rich Internet Application) plug-in(Adobe flash, flex, shockwave, javascript 
 gif with sound
 video with interaction(Youtube)
   
-# The Goal of GIFi
+# Goal of GIFi
 ### Problem statement
 Expand the GIF file format to include sounds with interaction
 why gif?

@@ -21,7 +21,8 @@ The schedule is encoded into a series of schedule pieces.
   
 ##### Schedule piece
 The below image is an example of synchronous sounds.  
-![](https://github.com/championv/gifi/blob/master/wiki_figures/schedule_piece.png)
+<!-- ![](https://github.com/championv/gifi/blob/master/wiki_figures/schedule_piece.png) -->
+<img src="https://github.com/championv/gifi/blob/master/wiki_figures/schedule_piece.png" width="400">
 In the figure, sound A and sound B are scheduled.
 A sound piece is generated when one of them starts or stops so that the number of playable sounds during the piece does not change.
 Each schedule piece consists of its end-time and name-tag of playable sounds.
@@ -33,7 +34,7 @@ Since GIFi can not contain all the centroids at every time, it sparsely stores c
 Let's assume a sound circle has n centroids, \<t_1, (x_1, y_1)\>, \<t_2, (x_2, y_2)\>, ..., \<t_n, (x_n, y_n)\>, which are sorted in time ascending order.
 Then the GIFi player linearly interpolates centroids for each time segment [t_i, t_(i+1)], where t_(n+1) is the GIF animation finishing time, as follows.    
   
-<img src="https://github.com/championv/gifi/blob/master/wiki_figures/linear_interpolation.png" width="400" align="middle">
+<img src="https://github.com/championv/gifi/blob/master/wiki_figures/linear_interpolation.png" width="400" align="middle" >
 <!--
 ![](https://github.com/championv/gifi/blob/master/wiki_figures/linear_interpolation.png)
 x = x_1, \ for \ t\in [0, t_1]

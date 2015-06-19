@@ -28,7 +28,7 @@ The below image is an example of synchronous sounds.
   
   
 In the figure, sound A and sound B are scheduled.
-A sound piece is generated when one of them starts or stops so that the number of playable sounds during the piece does not change.
+A sound piece is generated whenever one of them starts or stops so that the number of playable sounds during the piece does not change.
 Each schedule piece consists of its end-time and name-tag of playable sounds.
 For example, in the piece #3, its end-time is t3 and playable sound is sound B.
   

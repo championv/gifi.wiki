@@ -7,12 +7,28 @@ GIFi is the more interactive GIF supporting such sounds and interactions.
 
 # Analysis of GIF and others
 The currently used GIF versions are 87a and 89a, which means the last update was done in 1989.
-The unique experience GIF gives is cool but the computer technologies grew up too much for 25 years.
+Even if it is a super grandfather in computer tech area, it is surprisingly still alive.
+The secret key of its longevity is its own user experience.
+A GIF image contains a couple of image frames which compose a short animation.
+The animation repeats infinitely, and it is not required to be high resolution and contain many frames.
+Its short repeating animation gives a kind of rhythmical feeling.
+Its lightness makes it more portable and users easy to consume.
+
+These unique experiences GIF gives are cool but the computer technologies grew up too much for 25 years.
 Also other image formats are born very long time ago, although there were recent some updates.  
 <!-- // image formats birth year and lated version year table here  
 // image formats / birth year / lated update date  -->
-At this point I recognized that most of the image file formats does not care about the mobile computing environment when they were born.  
+Finally, I recognized that most of the contemporary image formats do not take account of the mobile computing environment.  
 
+
+
+# Next generation image format
+image should contain animation
+image vs video
+image vs audio (e.g., samsung sound shot)
+video vs audio
+
+<!-- 
 Then what should image file formats include for receiving the mobile computing era?
 First, images should be dynamic.  
 Generally speaking, the dynamic image is called video.
@@ -29,12 +45,7 @@ develope video formats and players.
 
 Second, images should open their mind.  
 That is images should do their endeavor to receive and understand viewer's intention and interactions.
-
-# Next generation image format
-image should contain animation
-image vs video
-image vs audio (e.g., samsung sound shot)
-video vs audio
+-->
   
 <!--
 # Related works

@@ -73,16 +73,15 @@ why interactions? -->
 ### Constraints
   
 ### Approach
-GIFi expresses sounds as circles called, [Sound Circle](https://github.com/championv/gifi/wiki/Sound-Circle). Sound circles enable GIFi to be audible and interactive. They are generated and scheduled on the [GIFi creator](https://github.com/championv/gifi/wiki/gifi4j#creator).
-GIFi file format.  
-GIF binary  
-sound schedule  
-sound circles  
-sound binaries  
-  
+GIFi expresses sounds as circles called, [Sound Circle](https://github.com/championv/gifi/wiki/Sound-Circle). Sound circles enable GIFi to be audible and interactive. 
 To support the new file format, I implemented four tools, creator, encoder, decoder, and player.
 [gifi4j](https://github.com/championv/gifi/wiki/gifi4j) implements all four tools in Java.
 [gifi4js](https://github.com/championv/gifi/wiki/gifi4js) implements decoder and player in Javascript.
+
+* creator: [GIFi creator](https://github.com/championv/gifi/wiki/gifi4j#creator) helps user to blend sounds and interactions to existing GIF.
+* encoder: [GIFi encoder](https://github.com/championv/gifi/wiki/gifi4j#encoder) encodes sound schedules and sound circles created by the user into [GIFi binary](https://github.com/championv/gifi/wiki/GIFi-format).
+* decoder: [GIFi encoder](https://github.com/championv/gifi/wiki/gifi4j#decoder) translates GIFi binary and restores the GIFi instance.
+* player: [GIFi player](https://github.com/championv/gifi/wiki/gifi4j#player) plays GIFi.
   
 
 # Contributions

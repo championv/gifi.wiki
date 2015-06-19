@@ -16,12 +16,10 @@ Its lightness makes it more portable and users easy to consume.
 
 These unique experiences GIF gives are cool but the computer technologies grew up too much for 25 years.
 Also other image formats are born very long time ago, although there were recent some updates.  
+Finally, I recognized that most of the contemporary image formats do not take account of the mobile computing environment.  
 <!-- // image formats birth year and lated version year table here  
 // image formats / birth year / lated update date  -->
-Finally, I recognized that most of the contemporary image formats do not take account of the mobile computing environment.  
-
-
-
+  
 # Next generation image format
 image should contain animation
 image vs video

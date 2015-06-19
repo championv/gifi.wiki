@@ -68,10 +68,12 @@ I believe to provide fruitful mobile experience, image should take account for u
 The goal of GIFi is to support such features by expanding the GIF file format.
 <!-- why gif?
 why sound?
-why interactions? -->
+why interactions?
   
 ### Constraints
-  
+GIFi should process
+-->
+
 ### Approach
 GIFi expresses sounds as circles called, [Sound Circle](https://github.com/championv/gifi/wiki/Sound-Circle). Sound circles enable GIFi to be audible and interactive. 
 To support the new file format, I implemented four tools, creator, encoder, decoder, and player.

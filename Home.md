@@ -15,12 +15,14 @@ Its short repeating animation gives a kind of rhythmical feeling.
 Its lightness makes it more portable and users easy to consume.
 
 These unique experiences are cool but the computer technologies grew up too much for 25 years.
-Also other image formats are born very long time ago, although there were recent some updates.
+Also other image formats are born very long time ago, although some of them have recent updates.
 Finally, I recognized that most of the contemporary image formats do not take account of the mobile computing environment.  
 <!-- // image formats birth year and lated version year table here  
 // image formats / birth year / lated update date  -->
   
 # Next generation image format
+I believe we can find some clues for the next generation image format from GIF case.
+
 image should contain animation
 image vs video
 image vs audio (e.g., samsung sound shot)
@@ -70,8 +72,8 @@ sound circles
 sound binaries  
   
 To support the new file format, I implemented four tools, creator, encoder, decoder, and player.
-[gifi4j](https://github.com/championv/gifi/wiki/gifi4j) implements all four tooles in Java.
-[gifi4js] (https://github.com/championv/gifi/wiki/gifi4js) implements decoder and player in Javascript.
+[gifi4j](https://github.com/championv/gifi/wiki/gifi4j) implements all four tools in Java.
+[gifi4js](https://github.com/championv/gifi/wiki/gifi4js) implements decoder and player in Javascript.
   
 
 # Contributions

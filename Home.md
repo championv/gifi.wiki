@@ -19,15 +19,23 @@ Also other image formats are born very long time ago, although some of them have
 Finally, I recognized that most of the contemporary image formats do not take account of the mobile computing environment.  
 <!-- // image formats birth year and lated version year table here  
 // image formats / birth year / lated update date  -->
-  
+<!--
 # Next generation image format
 I believe we can find some clues for the next generation image format from GIF case.
+First, we need to draw a line between the image and video.
+Their main difference is the audio, but I believe the more important feature for us to consider is playing time.
+GIF contains many images but 
+
+Video is a series of images with audio.
+Then GIF can be a video if it contains audio?
+I believe that although GIF include audio in itself, it would still be an image rather than video.
+
 
 image should contain animation
 image vs video
 image vs audio (e.g., samsung sound shot)
 video vs audio
-
+-->
 <!-- 
 Then what should image file formats include for receiving the mobile computing era?
 First, images should be dynamic.  
@@ -56,10 +64,11 @@ video with interaction(Youtube)
   
 # Goal of GIFi
 ### Problem statement
-Expand the GIF file format to include sounds with interaction
-why gif?
+I believe to provide fruitful mobile experience, image should take account for user experiences using features like animations, sounds and interactions.
+The goal of GIFi is to support such features by expanding the GIF file format.
+<!-- why gif?
 why sound?
-why interactions?
+why interactions? -->
   
 ### Constraints
   

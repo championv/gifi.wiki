@@ -18,7 +18,7 @@ A simple example is a reaction sound, which should react to user's action immedi
 So GIFi will support both types of sounds, but currently it only supports synchronous sounds.
   
 ### Synchronous sounds
-The GIFi creator can specify when a sound plays with gifi4j GIFi creator.
+Users can specify when a sound plays with gifi4j GIFi creator.
 The schedule is encoded into a series of schedule pieces.
   
 ##### Schedule piece

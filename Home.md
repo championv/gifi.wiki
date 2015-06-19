@@ -6,7 +6,7 @@ And I believe if I season it with some interactions, it would be wonderful.
 GIFi is the more interactive GIF supporting such sounds and interactions.
 
 # Analysis of GIF and others
-The currently used GIF versions are 87a and 89a, which means the last update was done in 1989.
+The currently used GIF versions is 89a, which means the last update was done in 1989.
 Even if it is a super grandfather in computer tech area, it is surprisingly still alive.
 The secret key of its longevity is its own user experience.
 A GIF image contains a couple of image frames which compose a short animation.

@@ -49,33 +49,34 @@ y = \frac{y_{i+1}-y_i}{t_{i+1}-t_i} \times (t-t_i) + y_i, \ for \ t \in [t_i, t_
 -->  
   
 # Interactions
+<!--
 In GIFi creation, users can season some interactive sound effects to the GIFi.
-GIFi supports 
-SC uses mouse pointer position and touch actions to provide more interactive experiences.
+GIFi supports  uses mouse pointer position and touch actions to provide more interactive experiences.
 ### The alternative of mouse pointer hovering position for touch interface.
 These days lots of web contents are consumed on the smart phone.
 Unfortunately, there is no hovering mouse pointer position alternative for the touch interface.
 So I decided to map mouse hovering position to the touch click position as temporary method.
-  
+
 One interest thing about this issue is the Samsung Galaxy Note's S-Pen.
 It captures the hovering pen position so that it can partially resolve the problem.
-  
+-->
 ### Audiance Vector based sound effects
 image depicting the audiance vector here.
-SC palyer calculates the audiance vector,  
-v_audiance = v_mouse_position - v_sound_circle_center  
-or  
-v_audiance = v_touch_position - v_sound_circle_center    
-Based on the vector, it generates two kinds of sound effects as below.  
+The GIFi player calculates the audiance vector,
+  
+v_audiance = v_mouse_position - v_sound_circle_center, in desk top  
+v_audiance = v_touch_position - v_sound_circle_center, in smart phone
+  
+Based on the vector, the GIFi can generate two kinds of sound effects as below.  
 
 ###### Distance based sound effects
-SC player calculates the distance,
-distance = |v_audiance|  
+The GIFi player calculates the distance,
+d = |v_audiance|  
 , and makes use of it for linear volume and pitch control.
 * Volume control  
-volume = (max_volume-min_volume) * distance/sound_circle_radius + min_volume  
+volume = (max_volume-min_volume) * d / sound_circle_radius + min_volume  
 * Pitch control  
-pitch = (max_pitch-min_pitch) * distance/sound_circle_radius + min_pitch  
+pitch = (max_pitch-min_pitch) * d / sound_circle_radius + min_pitch  
   
 ###### Direction based sound effects
 SC player calculates the disparity,

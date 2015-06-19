@@ -64,7 +64,7 @@ video with interaction(Youtube)
   
 # Goal of GIFi
 ### Problem statement
-To provide fruitful mobile experience, image should take account for user experiences using features like animations, sounds and interactions.
+To provide rich mobile experience, image should take account for user experiences using features like animations, sounds and interactions.
 The goal of GIFi is to support such features by expanding the GIF file format.
 <!-- why gif?
 why sound?

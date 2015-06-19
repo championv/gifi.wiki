@@ -87,7 +87,7 @@ pitch = pitch_{max} - pitch_{min} \times d / r_{circle} + pitch_{min}
 -->
 ##### Direction based sound effects
 The GIFi player calculates the disparity,  
-<img src="https://github.com/championv/gifi/blob/master/wiki_figures/disparity.png", width="150">  
+<img src="https://github.com/championv/gifi/blob/master/wiki_figures/disparity.png", width="200">  
 , and makes use of it for linear volume and pitch disparity control.  
 * Volume control  
 <img src="https://github.com/championv/gifi/blob/master/wiki_figures/disparity_vol.png", width="250">  

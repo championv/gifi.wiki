@@ -20,7 +20,7 @@ GIFi schedules its sounds into [schdule-pieces](https://github.com/championv/gif
  * indices: sound indices to be played during the schedule-piece
   
 ### Sound circles
-GIFi expresses its sounds as sound circles. Each [sound-circle](https://github.com/championv/gifi/wiki/Sound-circle) has radius, temporal circle positions, minimum volume, maximum volume, sound size, and original sound binary.
+GIFi expresses its sounds as sound circles. Each [sound circle](https://github.com/championv/gifi/wiki/Sound-circle) has radius, temporal circle positions, minimum volume, maximum volume, sound size, and original sound binary.
 <!-- sound circles binary image here -->
 * format: "GIFi-SoundCircle", which informs decoder that a sound circle part starts.
 * version: "2015a", which informs decoder the sound circle binary format version.

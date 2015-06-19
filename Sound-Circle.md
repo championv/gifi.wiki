@@ -61,7 +61,6 @@ One interest thing about this issue is the Samsung Galaxy Note's S-Pen.
 It captures the hovering pen position so that it can partially resolve the problem.
 -->
 ### Audiance Vector based sound effects
-image depicting the audiance vector here.
 The GIFi player calculates the audiance vector,
   
 <img src="https://github.com/championv/gifi/blob/master/wiki_figures/v_audiance_mouse.png", width="500">  

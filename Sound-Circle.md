@@ -64,21 +64,28 @@ It captures the hovering pen position so that it can partially resolve the probl
 image depicting the audiance vector here.
 The GIFi player calculates the audiance vector,
   
-v_audiance = v_mouse_position - v_sound_circle_center, in desk top  
-v_audiance = v_touch_position - v_sound_circle_center, in smart phone
+<img src="https://github.com/championv/gifi/wiki_figures/v_audiance_mouse.png", width="500">  
+<img src="https://github.com/championv/gifi/wiki_figures/v_audiance_touch.png", width="500">  
   
 Based on the vector, the GIFi can generate two kinds of sound effects as below.  
 
-###### Distance based sound effects
+##### Distance based sound effects
 The GIFi player calculates the distance,
-d = |v_audiance|  
+<img src="https://github.com/championv/gifi/wiki_figures/d.png", width="500">  
 , and makes use of it for linear volume and pitch control.
 * Volume control  
-volume = (max_volume-min_volume) * d / sound_circle_radius + min_volume  
+<img src="https://github.com/championv/gifi/wiki_figures/vol_control.png", width="500">
 * Pitch control  
-pitch = (max_pitch-min_pitch) * d / sound_circle_radius + min_pitch  
+<img src="https://github.com/championv/gifi/wiki_figures/pitch_control.png", width="500">
   
-###### Direction based sound effects
+<!--
+v_{audiance} = v_{mouse-position} - v_{circle-centroid}
+v_{audiance} = v_{touch-position} - v_{circle-centroid}
+d = \left | v_{audiance} \right |
+vol = vol_{max} - vol_{min} \times d / r_{circle} + vol_{min}
+pitch = pitch_{max} - pitch_{min} \times d / r_{circle} + pitch_{min}
+-->
+##### Direction based sound effects
 SC player calculates the disparity,
 disparity = v_audiance.x  
 , and makes use of it for linear volume and pitch disparity control.

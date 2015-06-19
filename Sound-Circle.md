@@ -7,12 +7,14 @@ In that case, the player mixes and plays all the specified sounds at the same ti
 # Scheduling
 Playing sound whenever the user mouse pointer in the orbit can make a side effect.
 There are many types of sounds but most of them should be aware of the situation around the sound itself.
-For example, there is a GIFi which shows a couple, a man saying "I love you.", and a woman saying "me, too.".
+For example, there is a GIFi which shows a couple, a man saying "I love you.", and an woman saying "me, too.".
 In this GIFi, the man's voice and woman's voice are represented as individual sound circles.
 If the woman's voice plays whenever the mouse is on the woman's face, users can hear "me, too." ahead of "I love you".
 To control these weird situations, GIFi supports pre-defined synchronous sound scheduling.
+  
+  
 But sometimes asynchronous sounds are also needed.
-A simple examples is reaction sound, which should react to user's action immediately.
+A simple example is a reaction sound, which should react to user's action immediately.
 So GIFi will support both types of sounds, but currently it only supports synchronous sounds.
   
 ### Synchronous sounds

@@ -15,11 +15,11 @@ In the panel, each sound has its own time slider, and the user can decide sound 
   
 # Encoder
 If the user press the "Render" button, the encoder encodes the info on the gifi4j creator, and generates a GIFi file.
-You can find the encoder codes in com.jongseok.gifi.Gifi.java.
+You can find the encoder codes in [com.jongseok.gifi.Gifi.java](https://github.com/championv/gifi/blob/master/gifi4j/src/com/jongseok/gifi/Gifi.java).
 
 # Decoder
 It restores the Java GIFi instance from the GIFi file.
-You can find the decoder codes in com.jongseok.gifi.decoder.GifiDecoder.java
+You can find the decoder codes in [com.jongseok.gifi.decoder.GifiDecoder.java](https://github.com/championv/gifi/blob/master/gifi4j/src/com/jongseok/gifi/decoder/GifiDecoder.java).
 
 # Player
 It is not fully implemented yet. It would be updated.

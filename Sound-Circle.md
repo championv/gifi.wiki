@@ -28,9 +28,16 @@ Each schedule piece consists of its end-time and name-tag of playable sounds.
 For example, in the piece #3, its end-time is t3 and playable sound is sound B.
   
 # Animation
-Sound circle can animate as time goes. GIFi stores a series of a circle centroid with the associated time.
-Users of GIFi creator can locations the circle at specific time.
-Then the creator
+Sound circle can animate as time goes. GIFi stores a series of circle centroid in <key, value> form where the key is time in milli seconds and the value is a circle centroid at the time.
+Since GIFi can not contain all the centroids at every time, it sparsely stores centroids and interpolates them in playing time.
+Let's assume a sound circle has n centroids, <t_1, (x_1, y_1)>, <t_2, (x_2, y_2)>, ..., <t_n, (x_n, y_n)>, which are sorted in time ascending order.
+Then the GIFi player linearly interpolates centroids for each time segment [t_i, t_(i+1)], where t_(n+1) is the GIF animation finishing time, as follows.    
+x = (x_(i+1)-x_i) / (t_(i+1)-t_i) * (t-t_i) + x_i, for all t in [t_i, t_(i+1)]  
+y = (y_(i+1)-y_i) / (t_(i+1)-t_i) * (t-t_i) + y_i, for all t in [t_i, t_(i+1)]  
+  
+For example, an user specifies circle centroids as <400, (233, 432)>, <1200, (544, 555)>, <3700, (440, 220)>.
+Then GIFi player linearly interpolates centroids for each time segments, [0, 400], [400, 1200], [1200, 3700], and [3700, 
+But user specified circle positions are sparse so that the GIFi player needs to interpolate it.
 
 
 Before assigning the animating circle to the SC, the schedule has to be built up first.

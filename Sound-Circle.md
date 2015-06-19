@@ -1,8 +1,8 @@
 GIFi renders its sound based on the interactions between users and sound circles.
 Sound circle is a circle which represents the orbit of the sound.
 If user's interactions like mouse pointer (in desktop) or touch (in smart-phone) are in the orbit of the sound, GIFi player plays the specific sound.
-And sometimes mouse pointer can locates on the overlapping area of two or many sound circles.
-In that case, the player mixes and plays all the sounds at the same time.
+And sometimes mouse pointer can locates on the overlapping area of two or more sound circles.
+In that case, the player mixes and plays all the specified sounds at the same time.
   
 # Scheduling
 Playing sound whenever the user mouse pointer in the orbit can make a side effect.

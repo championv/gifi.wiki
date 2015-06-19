@@ -102,4 +102,4 @@ pitch_{left} = pitch - d
 pitch_{right} = pitch + d
 -->
 # Binary Format
-The binary format for sound circles and their schedule is written in [GIFi format](https://github.com/championv/wiki/GIFi format).
+The binary format for sound circles and their schedule is written in [GIFi format](https://github.com/championv/gifi/wiki/GIFi-format).

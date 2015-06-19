@@ -78,20 +78,16 @@ To support the new file format, I implemented four tools, creator, encoder, deco
 [gifi4j](https://github.com/championv/gifi/wiki/gifi4j) implements all four tools in Java.
 [gifi4js](https://github.com/championv/gifi/wiki/gifi4js) implements decoder and player in Javascript.
 
-* creator: [GIFi creator](https://github.com/championv/gifi/wiki/gifi4j#creator) helps user to blend sounds and interactions to existing GIF.
-* encoder: [GIFi encoder](https://github.com/championv/gifi/wiki/gifi4j#encoder) encodes sound schedules and sound circles created by the user into [GIFi binary](https://github.com/championv/gifi/wiki/GIFi-format).
-* decoder: [GIFi encoder](https://github.com/championv/gifi/wiki/gifi4j#decoder) translates GIFi binary and restores the GIFi instance.
-* player: [GIFi player](https://github.com/championv/gifi/wiki/gifi4j#player) plays GIFi.
+* [creator](https://github.com/championv/gifi/wiki/gifi4j#creator): helps user to blend sounds and interactions to existing GIF.
+* [encoder](https://github.com/championv/gifi/wiki/gifi4j#encoder): encodes sound schedules and sound circles created by the user into [GIFi binary](https://github.com/championv/gifi/wiki/GIFi-format).
+* decoder: ranslates GIFi binary and restores the GIFi instance.
+* player: plays GIFi.  
   
-
 # Contributions
-GIFi is the first image which seamlessly includes audio. (vs. samsung sound shot)
-world first file format supporting interactivity
-Its javascript version decoder can run on almost any web browsers.
-So I can say gifi would be the world first file format which supports the user interaction without any "serious" and "heavy" machines like flash player, java VM, and so on.
+GIFi would be the first image format which seamlessly includes audio with short animation.
+Ans it would be the first image format supporting interactivity without any "serious" and "heavy" machines like flash player, java VM, and so on.
 
 # Future work
-high resolution image
-more sound circles
-visual reaction?
+I should finish my first implementation, first.
+And then, I will build up more application scenarios and support asynchronous sounds.
 

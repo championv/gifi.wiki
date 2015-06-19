@@ -71,7 +71,7 @@ Based on the vector, the GIFi can generate two kinds of sound effects as below.
 
 ##### Distance based sound effects
 The GIFi player calculates the distance,
-<img src="https://github.com/championv/gifi/blob/master/wiki_figures/d.png", width="500">  
+<img src="https://github.com/championv/gifi/blob/master/wiki_figures/d.png", width="300">  
 , and makes use of it for linear volume and pitch control.
 * Volume control  
 <img src="https://github.com/championv/gifi/blob/master/wiki_figures/vol_control.png", width="500">

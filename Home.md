@@ -3,20 +3,15 @@ Whenever I see a gif, I feel something is missing.
 That is the SOUND.  
 That missing motivated me to blend the sound with gif.  
 And I believe if I season it with some interactions, it would be wonderful.  
-GIFi is the more interactive GIF supporting sound effects.
+GIFi is the more interactive GIF supporting such sounds and interactions.
 
 # Analysis of GIF and others
-GIF is the oldest image file format used now.
-I believe the advantages are its animating feature and lightness, which they compose the unique experience of GIF itself.
-It made GIF as a unique noun and services like [GIPHY](http://www.giphy.com)
-It is the secret key how GIF survive until now.
-
-The currently used GIF versions are 87a and 89a which means the last update was done in 1989.
-The uniqueness of GIF is cool but the computer technologies grew up too much for 25 years.
-Also other image formats are born very long time ago, although there were some updates.  
-// image formats birth year and lated version year table here  
-// image formats / birth year / lated update date  
-At this point I recognized that most of the image file formats does not care about the mobile computing environment (in other words, IoT, CPS, embedded computing, and so on) when they were born.  
+The currently used GIF versions are 87a and 89a, which means the last update was done in 1989.
+The unique experience GIF gives is cool but the computer technologies grew up too much for 25 years.
+Also other image formats are born very long time ago, although there were recent some updates.  
+<!-- // image formats birth year and lated version year table here  
+// image formats / birth year / lated update date  -->
+At this point I recognized that most of the image file formats does not care about the mobile computing environment when they were born.  
 
 Then what should image file formats include for receiving the mobile computing era?
 First, images should be dynamic.  

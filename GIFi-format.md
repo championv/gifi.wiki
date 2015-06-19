@@ -9,7 +9,7 @@ The GIF part consists of two fields, gif_len and gif_bin.
 * gif_bin: the original GIF binary.
   
 ### Sound circle schedules
-GIFi schedules its sounds into [schdule-pieces](https://github.com/championv/wiki/Sound-circle#Scheduling) for synchronous sound playing. Each schedule-piece has its end-time and sound indices to play during the schedule-piece.  
+GIFi schedules its sounds into [schdule-pieces](https://github.com/championv/gifi/wiki/Sound-Circle#schedule-piece) for synchronous sound playing. Each schedule-piece has its end-time and sound indices to play during the schedule-piece.  
 <!-- sound circles schedules part here -->
 * format: "Sound Schedule", which informs decoder the sound circle scheduling part starts. 
 * version: "2015a", which informs decoder the sound circle scheduling method version.

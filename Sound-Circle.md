@@ -22,7 +22,7 @@ The schedule is encoded into a series of schedule pieces.
 ##### Schedule piece
 The below image is an example of synchronous sounds.  
 <!-- ![](https://github.com/championv/gifi/blob/master/wiki_figures/schedule_piece.png) -->
-<img src="https://github.com/championv/gifi/blob/master/wiki_figures/schedule_piece.png" width="400">
+<img src="https://github.com/championv/gifi/blob/master/wiki_figures/schedule_piece.png" align="middle" width="400">
   
   
 In the figure, sound A and sound B are scheduled.

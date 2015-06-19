@@ -90,10 +90,16 @@ The GIFi player calculates the disparity,
 <img src="https://github.com/championv/gifi/blob/master/wiki_figures/disparity.png", width="150">  
 , and makes use of it for linear volume and pitch disparity control.
 * Volume control  
-<img src="https://github.com/championv/gifi/blob/master/wiki_figures/disparity_vol.png", width="500">  
+<img src="https://github.com/championv/gifi/blob/master/wiki_figures/disparity_vol.png", width="350">  
 * Pitch control  
-<img src="https://github.com/championv/gifi/blob/master/wiki_figures/disparity_pitch.png", width="500">  
+<img src="https://github.com/championv/gifi/blob/master/wiki_figures/disparity_pitch.png", width="350">  
 
-
+<!--
+d = v_{audiance}.x
+vol_{left} = vol - d
+vol_{right} = vol + d
+pitch_{left} = pitch - d
+pitch_{right} = pitch + d
+-->
 # Binary Format
 The binary format for sound circles and their schedule is written in [GIFi format](https://github.com/championv/wiki/GIFi format).

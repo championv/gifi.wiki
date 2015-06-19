@@ -82,7 +82,7 @@ To support the new file format, I implemented four tools, creator, encoder, deco
 
 * [creator](https://github.com/championv/gifi/wiki/gifi4j#creator): helps user to blend sounds and interactions to existing GIF.
 * [encoder](https://github.com/championv/gifi/wiki/gifi4j#encoder): encodes sound schedules and sound circles created by the user into [GIFi binary](https://github.com/championv/gifi/wiki/GIFi-format).
-* decoder: ranslates GIFi binary and restores the GIFi instance.
+* decoder: translates GIFi binary and restores the GIFi instance.
 * player: plays GIFi.  
   
 # Contributions
@@ -91,5 +91,5 @@ And it would be the first image format supporting interactivity without any "ser
 
 # Future work
 I should finish my first implementation, first.
-And then, I will build up more application scenarios and support asynchronous sounds.
+And then, I will think of more application scenarios and supporting asynchronous sounds.
 

@@ -8,14 +8,18 @@ Users can load a GIF by "open GIF" button and sounds by "open Sound" button.
 #### Sound circle generation
 "Set Sound Circle" buttons of Sound Panel enables an user can draw a circle of specific sound by dragging mouse on Animation Panel.
 To make the circle animate, the user can select and drag the circle after choosing the timing on the time slider of Animation Panel.  
+  
 #### Sound circle scheduling
 Users can define the [synchronous schedule](https://github.com/championv/gifi/wiki/Sound-Circle#synchronous-sounds) of sounds using time slider of Sound Panel.
 In the panel, each sound has its own time slider, and the user can decide sound appearing time on it.
   
 # Encoder
-It generates schedule pieces based on the information from the schedule panel.
-And then it encodes GIF, sound circle schedule, and sound circles according to the [GIFi format](https://github.com/championv/gifi/wiki/GIFi-format)
+If the user press the "Render" button, the encoder encodes the info on the gifi4j creator, and generates a GIFi file.
+You can find the encoder codes in com.jongseok.gifi.Gifi.java.
 
 # Decoder
+It restores the Java GIFi instance from the GIFi file.
+You can find the decoder codes in com.jongseok.gifi.decoder.GifiDecoder.java
 
 # Player
+It is not fully implemented yet. It would be updated.

@@ -1,4 +1,4 @@
-<img src="https://github.com/championv/gifi/blob/master/wiki_figures/format.png" align="middle" width="400">  
+<img src="https://github.com/championv/gifi/blob/master/wiki_figures/format.png" align="middle" width="400" align="center">  
 The GIFi binary consists of three parts, [GIF](https://github.com/championv/gifi/wiki/GIFi-format#gif), [sound circle schedules](https://github.com/championv/gifi/wiki/GIFi-format#sound-circle-schedules), and [sound circles](https://github.com/championv/gifi/wiki/GIFi-format#sound-circles).
 ### GIF
 GIFi uses original GIF binary for reducing implementation complexities.

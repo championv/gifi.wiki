@@ -2,7 +2,7 @@ It contains four Java-based tools for GIFi creation, encoding, decoding, and pla
 
 # Creator
 gifi4j creator enables users to add sounds and interactions into the existing GIF.
-<img src="https://github.com/championv/gifi/blob/master/wiki_figures/gifi4j_creator.png" width="400">  
+<img src="https://github.com/championv/gifi/blob/master/wiki_figures/gifi4j_creator.png" width="600">  
 Users can load a GIF by "open GIF" button and sounds by "open Sound" button.
   
 #### Sound circle generation

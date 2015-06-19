@@ -14,7 +14,7 @@ The animation repeats infinitely, and it is not required to be high resolution a
 Its short repeating animation gives a kind of rhythmical feeling.
 Its lightness makes it more portable and users easy to consume.
 
-These unique experiences GIF gives are cool but the computer technologies grew up too much for 25 years.
+These unique experiences are cool but the computer technologies grew up too much for 25 years.
 Also other image formats are born very long time ago, although there were recent some updates.
 Finally, I recognized that most of the contemporary image formats do not take account of the mobile computing environment.  
 <!-- // image formats birth year and lated version year table here  

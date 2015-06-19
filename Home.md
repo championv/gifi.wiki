@@ -87,7 +87,7 @@ To support the new file format, I implemented four tools, creator, encoder, deco
   
 # Contributions
 GIFi would be the first image format which seamlessly includes audio with short animation.
-Ans it would be the first image format supporting interactivity without any "serious" and "heavy" machines like flash player, java VM, and so on.
+And it would be the first image format supporting interactivity without any "serious" and "heavy" machines like flash player, java VM, and so on.
 
 # Future work
 I should finish my first implementation, first.

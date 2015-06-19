@@ -28,10 +28,10 @@ The below image is an example of synchronous sounds.
   
   
 In the figure, sound A and sound B are scheduled.
-A sound piece is generated whenever one of them starts or stops. 
-<!-- so that the number of playable sounds during the piece does not change. -->
+A sound piece is generated whenever one of them starts or stops.
 Each schedule piece consists of its end-time and name-tag of playable sounds.
 For example, in the piece #3, its end-time is t3 and playable sound is sound B.
+<!-- so that the number of playable sounds during the piece does not change. -->
   
 # Animation
 Sound circle can animate as time goes. GIFi stores a series of circle centroid in <key, value> form where the key is time in milli seconds and the value is a circle centroid at the time.

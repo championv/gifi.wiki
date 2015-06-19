@@ -41,10 +41,12 @@ image vs video
 image vs audio (e.g., samsung sound shot)
 video vs audio
   
+<!--
 # Related works
 RIA(Rich Internet Application) plug-in(Adobe flash, flex, shockwave, javascript based flash by Firefox, MS silverlight, JavaFX, Apple quicktime): heavy, javascript is including more features of them day by day, e.g., web based video player was on flash but these day they are based on HTML5.
 gif with sound
 video with interaction(Youtube)
+-->
   
 # Goal of GIFi
 ### Problem statement

@@ -32,48 +32,15 @@ Sound circle can animate as time goes. GIFi stores a series of circle centroid i
 Since GIFi can not contain all the centroids at every time, it sparsely stores centroids and interpolates them in playing time.
 Let's assume a sound circle has n centroids, \<t_1, (x_1, y_1)\>, \<t_2, (x_2, y_2)\>, ..., \<t_n, (x_n, y_n)\>, which are sorted in time ascending order.
 Then the GIFi player linearly interpolates centroids for each time segment [t_i, t_(i+1)], where t_(n+1) is the GIF animation finishing time, as follows.    
-![equation](http://www.sciweavers.org/tex2img.php?eq=1%2Bsin%28mc%5E2%29%0D%0A&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
-x = (x_(i+1)-x_i) / (t_(i+1)-t_i) \* (t-t_i) + x_i, for all t in [t_i, t_(i+1)]  
-y = (y_(i+1)-y_i) / (t_(i+1)-t_i) \* (t-t_i) + y_i, for all t in [t_i, t_(i+1)]  
+![](https://github.com/championv/gifi/blob/master/wiki_figures/linear_interpolation.png)
+
+<!--
+x = x_1, \ for \ t\in [0, t_1]
+y = y_1, \ for \ t\in [0, t_1]
+x = \frac{x_{i+1}-x_i}{t_{i+1}-t_i} \times (t-t_i) + x_i, \ for \ t \in [t_i, t_{i+1}]
+y = \frac{y_{i+1}-y_i}{t_{i+1}-t_i} \times (t-t_i) + y_i, \ for \ t \in [t_i, t_{i+1}]
+-->  
   
-For example, an user specifies circle centroids as <400, (233, 432)>, <1200, (544, 555)>, <3700, (440, 220)>.
-Then GIFi player linearly interpolates centroids for each time segments, [0, 400], [400, 1200], [1200, 3700], and [3700, 
-But user specified circle positions are sparse so that the GIFi player needs to interpolate it.
-
-
-Before assigning the animating circle to the SC, the schedule has to be built up first.
-At the timing of the first sound starting, there has to be a first circle.
-The time unit of the sound circle animation is 100 ms.
-
-The SC animation is represented in a radius and 2-D points with timing.
-The user can mark the location of the SC in the every 100 ms.
-But even if the SC has very sparse circles, GIFI decoder linearly interpolate it.
-Let's assume a SC has n centroids, <t_1, (x_1, y_1)>, <t_2, (x_2, y_2)>, ..., <t_n, (x_n, y_n)>, which are sorted in time ascending order.
-Then the decoder generate the linear moving model,  
-  
-x = (x_(i+1)-x_i) / (t_(i+1)-t_i) * (t-t_i) + x_i, for all t in [t_i, t_(i+1)]  
-y = (y_(i+1)-y_i) / (t_(i+1)-t_i) * (t-t_i) + y_i, for all t in [t_i, t_(i+1)]  
-  
-Let's have an example of animating SC with a SC whose parameters are as below.
-* sound playing time: 1300 ms
-* schedule: 400 ms ~ 1699 ms, 3100 ms ~ 4399 ms
-* radius: 100 px
-* centroids: <400, (233, 432)>, <1200, (544, 555)>, <3700, (440, 220)>  
-  
-The example SC has three centroids.
-The first centroid at the initial sound starting time is mendatory for all SCs.
-If the number of centroids is more than two, the SC animates according to the specified time.
-In the example, the second centroid is at time 1200 ms.
-The decoder genrates the linear animating model for each axis as below.  
-x = (544-233) / (1200-400) * t + 233, for t in [400, 1200]  
-x = (440-544) / (3700-1200) * t + 544, for t in [1200, 3700]  
-y = (555-432) / (1200-400) * t + 432, for t in [400, 1200]  
-y = (220-555) / (3700-1200) * t + 555, for t in [1200, 3700]  
-
-Every sound has to have a circle.
-
-
-
 # Interactions
 In GIFi creation, users can season some interactive sound effects to the GIFi.
 GIFi supports 

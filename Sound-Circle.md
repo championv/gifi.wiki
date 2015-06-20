@@ -34,7 +34,7 @@ For example, in the piece #3, its end-time is t3 and playable sounds are sound A
 <!-- so that the number of playable sounds during the piece does not change. -->
   
 # Animation
-Sound circle can animate as time goes. GIFi stores a series of circle centroid in <key, value> form where the key is time in milli seconds and the value is a circle centroid at the time.
+Sound circle can animate as time goes. GIFi stores a series of circle centroid in \<key, value\> form where the key is time in milli seconds and the value is a circle centroid at the time.
 Since GIFi can not contain all the centroids at every time, it sparsely stores centroids and interpolates them in playing time.
 Let's assume a sound circle has n centroids, \<t_1, (x_1, y_1)\>, \<t_2, (x_2, y_2)\>, ..., \<t_n, (x_n, y_n)\>, which are sorted in time ascending order.
 Then the GIFi player linearly interpolates centroids for each time segment [t_i, t_(i+1)], where t_(n+1) is the GIF animation finishing time, as follows.    
